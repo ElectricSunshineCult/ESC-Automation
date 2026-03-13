@@ -24,7 +24,7 @@
 
 const CONFIG = {
   // Google Drive
-  DRIVE_FOLDER_ID: '120tM90lfHYKjiTfnBIf9Xjy4s0BLDzYU',
+  DRIVE_FOLDER_ID: '[DRIVE_FOLDER_ID]',
   
   // Sheet Settings
   SHEET_NAME: 'Sheet1',
